@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\mipmap-xxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\layout_dialog_add_todo.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\dialog_add_todo.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\mipmap-mdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\mipmap-mdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_header_gradient.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\header_gradient.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\mipmap-hdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\mipmap-hdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\layout_item_todo.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\item_todo.xml"
+    },
+    {
+        "merged": "com.todo.mqtt.app-merged_res-37:/layout_dialog_add_todo.xml.flat",
+        "source": "com.todo.mqtt.app-main-39:/layout/dialog_add_todo.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_item_bg.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\item_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\mipmap-xxxhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_done_btn_bg.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\done_btn_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\layout_dialog_mqtt.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\dialog_mqtt.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\mipmap-xhdpi\\ic_launcher.png"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_fab_bg.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\fab_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_status_dot_bg.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\status_dot_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_circle_btn_bg.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\circle_btn_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_delete_btn_bg.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\delete_btn_bg.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-merged_res-37:\\drawable_gradient_btn_bg.xml.flat",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\drawable\\gradient_btn_bg.xml"
+    }
+]

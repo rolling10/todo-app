@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-mergeDebugResources-36:\\layout\\item_todo.xml",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\item_todo.xml"
+    },
+    {
+        "merged": "com.todo.mqtt.app-mergeDebugResources-36:/layout/dialog_add_todo.xml",
+        "source": "com.todo.mqtt.app-main-39:/layout/dialog_add_todo.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-mergeDebugResources-36:\\layout\\dialog_mqtt.xml",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\dialog_mqtt.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-mergeDebugResources-36:\\layout\\dialog_add_todo.xml",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\dialog_add_todo.xml"
+    },
+    {
+        "merged": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-mergeDebugResources-36:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\rolli\\.gradle\\daemon\\8.9\\com.todo.mqtt.app-main-39:\\layout\\activity_main.xml"
+    }
+]

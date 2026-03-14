@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+drawable circle_btn_bg
+drawable delete_btn_bg
+drawable done_btn_bg
+drawable fab_bg
+drawable gradient_btn_bg
+drawable header_gradient
+drawable item_bg
+drawable status_dot_bg
+id btnAddTodo
+id btnDelete
+id btnDone
+id btnMqttSettings
+id btnPickDate
+id btnSendMqtt
+id checkRetained
+id editHost
+id editPort
+id editTodoText
+id editTopic
+id listView
+id spinnerQos
+id tabDone
+id tabExpired
+id tabIndicator
+id tabTodo
+id tvDueDate
+id tvDueDateLabel
+id tvTodoText
+layout activity_main
+layout dialog_add_todo
+layout dialog_mqtt
+layout item_todo
+mipmap ic_launcher
+string app_name
